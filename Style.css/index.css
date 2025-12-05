@@ -1,0 +1,94 @@
+
+/* GLOBAL STYLING */
+body {
+    font-family: "poppins", sans-serif;
+    background-color: #5d3a3a;
+    color: #3a1b1b;
+    margin: 0;
+}
+
+/* CENTER CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* SECTIONS */
+section {
+    background: white ;
+    border: radius 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px rgba(137, 65, 65, 0.08);
+}
+
+/* HEADER */
+.first_header h1 {
+ test-transform: uppercase;
+ color: #c97cle;
+
+}
+
+/* INGREDIENTS HEADINGS */
+.ingredients_list h2 {
+    color:#c97cle ;
+    test-transform: uppercase;
+}
+.ingredients_list h3 {
+    color: black;
+}
+/*LIST SPACING */
+ul,
+ol {
+    margin-left: 20px;
+}
+/*Instructions */
+
+.instructions h2 {
+    color: #c97cle;
+    text-transform: uppercase;
+}
+/* IMAGE GALLERY */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gallery img {
+    border-radius: 15px;
+    border: 3px solid #ffe3b0;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    transition: tranform 0.3s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+.nutrition h2 {
+    color: #350b35 le;
+    text-transform: uppercase;
+}
+
+/* TIPS */
+.tips li {
+    background-color: #fff3d9;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 5px solid #e2952a;
+    margin-bottom: 8px;
+}
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .gallery img {
+        width: 100%;
+        height: auto;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+}
